@@ -19,13 +19,13 @@ between devices or provide secure accounts.
 
 ## Deploy and configure AI help
 
-Deploy this repository to Vercel so `public/` is served as the website and
-`api/assistant.js` runs as a serverless function. Configure `GEMINI_API_KEY`
-as a **server-side environment secret** in the hosting dashboard (optionally
-set `GEMINI_MODEL`). Never put a provider key in browser code or commit it.
-Without that secret, the assistant returns a clear not-configured message.
-The assistant provides general information only; it is not medical advice.
-AI provider usage can incur charges; set provider quotas and hosting limits.
+The GitHub Pages workflow deploys `public/` as a static preview. The assistant
+API in `api/assistant.js` requires a serverless host, so use Vercel for a
+deployment with AI help. Configure `GEMINI_API_KEY` as a **server-side
+environment secret** in the hosting dashboard (optionally set `GEMINI_MODEL`).
+Never put a provider key in browser code or commit it. The assistant provides
+general information only; it is not medical advice. AI provider usage can
+incur charges; set provider quotas and hosting limits.
 
 Select English, Hindi, or Telugu in the website language menu. The current
 prototype translates key navigation labels; it is not a complete translation
