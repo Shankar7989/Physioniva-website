@@ -22,7 +22,7 @@
   [hidden]{display:none !important}
   html,body{margin:0}
   body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);min-height:100vh;font-size:16px;line-height:1.55;
-    background:#b4b4b4}
+    background:var(--paper)}
   h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:600;line-height:1.12;margin:0;letter-spacing:-.015em;color:var(--navy-3)}
   h1{font-size:46px}
   h2{font-size:28px}
@@ -35,6 +35,7 @@
   /* header */
   .top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 8px 24px -16px rgba(13,31,60,.7)}
   .top-in{max-width:1180px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+  .top-in label{color:#fff}
   .brand{display:flex;align-items:center;gap:14px}
   .brand-chip{background:#fff;border-radius:14px;padding:6px 12px;display:flex;align-items:center;height:56px;box-shadow:0 6px 18px -10px rgba(0,0,0,.5)}
   .brand-chip span{font-size:19px;color:var(--navy);font-weight:800;letter-spacing:-.03em}
@@ -265,7 +266,7 @@
       <div class="hero">
        <div class="eyebrow">Online physiotherapy</div>
        <h1 style="margin-top:12px">Feel better, from wherever you are.</h1>
-       <p class="lede">Book a registered physiotherapist for a video consultation. Pick a time, pay with any UPI app, and you're booked.</p>
+       <p class="lede">Find a physiotherapist, choose a time, and pay by UPI. Bookings are confirmed only after payment verification.</p>
        <div class="hero-stats">
         <div>
          <b id="hs-physios">0</b>physios available
@@ -315,7 +316,7 @@
         <ol class="ul" style="margin-top:12px">
          <li>Scan the payment code with any UPI app.</li>
          <li>Confirm the payment in the app.</li>
-         <li>Get your booking ID. The physio is told you're coming.</li>
+         <li>Your booking is confirmed only after a trusted payment service verifies payment.</li>
         </ol>
         <div class="summary" style="margin-top:22px" id="book-summary"></div>
        </aside>
@@ -544,7 +545,7 @@
     <div class="hero" style="margin-bottom:28px">
      <div class="eyebrow">For physiotherapists</div>
      <h1 style="margin-top:10px;font-size:40px">Join PhysioNiva and see patients from home.</h1>
-     <p class="lede">Create your profile once. Patients see it straight away, and every paid booking lands in your inbox.</p>
+     <p class="lede">Create a profile for this-device preview. Secure, shared registration and booking notifications need the production backend.</p>
     </div>
     <div class="tabs" role="tablist">
      <button role="tab" aria-selected="true" data-ptab="register">Register</button> <button role="tab" aria-selected="false" data-ptab="account">My account</button>
